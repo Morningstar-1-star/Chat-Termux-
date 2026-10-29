@@ -1,0 +1,6 @@
+{
+  "name": "NOVA",
+  "description": "Native Android AI command center with real tool execution, Termux integration, built-in browser, file editor, and activity monitor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">NOVA</string>
+    <string name="workspace_button_desc">Open Workspace and Terminal Drawer</string>
+    <string name="new_chat_desc">Start New Conversation</string>
+    <string name="activity_monitor_desc">Open AI Activity Monitor</string>
+    <string name="settings_desc">Open NOVA Settings</string>
+    <string name="send_message_desc">Send Message to NOVA</string>
+    <string name="attach_file_desc">Attach File or Media</string>
+    <string name="voice_input_desc">Voice Input</string>
+    <string name="stop_agent_desc">Stop Active AI Task</string>
+</resources>
